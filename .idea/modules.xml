@@ -3,6 +3,8 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/.idea/WarlordsMachineLearning.iml" filepath="$PROJECT_DIR$/.idea/WarlordsMachineLearning.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/balance-win-probability.iml" filepath="$PROJECT_DIR$/.idea/balance-win-probability.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/postgame-win-factors.iml" filepath="$PROJECT_DIR$/.idea/postgame-win-factors.iml" />
     </modules>
   </component>
 </project>

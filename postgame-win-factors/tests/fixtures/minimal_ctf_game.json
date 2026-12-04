@@ -1,0 +1,77 @@
+{
+  "time_left": 0,
+  "time_initial": 900,
+  "winner": "RED",
+  "target_points": 1500,
+  "blue_points": 1030,
+  "red_points": 1465,
+  "players": {
+    "RED": [
+      {
+        "uuid": {"$uuid": "9048540a-fd2d-4fa2-8aea-b3e1c8b02ef6"},
+        "name": "RedOne",
+        "spec": "DEFENDER",
+        "skill_boost": "WOUNDING_STRIKE_DEFENDER",
+        "spec_boost": "VITALITY_BOOST",
+        "seconds_in_combat": 522,
+        "seconds_in_respawn": 40,
+        "flag_captures": 0,
+        "flag_returns": 2,
+        "total_damage_on_carrier": {"$numberLong": "12531"},
+        "total_healing_on_carrier": {"$numberLong": "300"},
+        "blocks_travelled": 1396541,
+        "total_kills": 15,
+        "total_assists": 29,
+        "total_deaths": 4,
+        "total_damage": {"$numberLong": "182942"},
+        "total_healing": {"$numberLong": "46982"},
+        "total_absorbed": {"$numberLong": "89523"},
+        "kills": [0, 2, 1],
+        "damage": [{"$numberLong": "7535"}, {"$numberLong": "16468"}, {"$numberLong": "9013"}],
+        "ability_stats": {
+          "WOUNDING_STRIKE_DEFENDER": {
+            "targets_struck": 148,
+            "times_used": 148,
+            "_class": "com.ebicep.warlords.abilities.WoundingStrikeDefender$WoundingStrikeDefenderStats"
+          }
+        }
+      }
+    ],
+    "BLUE": [
+      {
+        "uuid": {"$uuid": "7a0f700f-f64b-4d49-9e2c-fa13882a01d6"},
+        "name": "BlueOne",
+        "spec": "AQUAMANCER",
+        "skill_boost": "WATER_BOLT",
+        "spec_boost": "DIVINE_PURIFICATION",
+        "seconds_in_combat": 436,
+        "seconds_in_respawn": 73,
+        "flag_captures": 0,
+        "flag_returns": 1,
+        "total_damage_on_carrier": {"$numberLong": "886"},
+        "total_healing_on_carrier": {"$numberLong": "65536"},
+        "blocks_travelled": 678081,
+        "total_kills": 9,
+        "total_assists": 11,
+        "total_deaths": 7,
+        "total_damage": {"$numberLong": "66552"},
+        "total_healing": {"$numberLong": "277334"},
+        "total_absorbed": {"$numberLong": "32343"},
+        "kills": [0, 0, 1],
+        "damage": [{"$numberLong": "5518"}, {"$numberLong": "5680"}, {"$numberLong": "4111"}],
+        "ability_stats": {
+          "WATER_BOLT": {
+            "targets_hit": 656,
+            "times_used": 209,
+            "_class": "com.ebicep.warlords.abilities.WaterBolt$WaterBoltStats"
+          }
+        }
+      }
+    ]
+  },
+  "exact_date": {"$date": "2026-11-07T22:39:37.078Z"},
+  "game_mode": "CAPTURE_THE_FLAG",
+  "game_addons": ["PRIVATE_GAME", "FREEZE_GAME"],
+  "counted": true,
+  "map": "RIFT"
+}

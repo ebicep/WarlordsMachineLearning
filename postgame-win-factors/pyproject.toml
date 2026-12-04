@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "postgame-win-factors"
+version = "0.1.0"
+description = "Mongo export and game-level models for post-game win factor analysis"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.0",
+    "scikit-learn>=1.3",
+    "pymongo>=4.6",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.scripts]
+postgame-win-factors-export = "postgame_win_factors.export_games:main"
+postgame-win-factors-train = "postgame_win_factors.train:main"
+postgame-win-factors-analyze = "postgame_win_factors.analyze:main"
+postgame-win-factors-predict = "postgame_win_factors.predict_matchup:main"
+postgame-win-factors-profiles = "postgame_win_factors.player_profile_cache:main"
+postgame-win-factors-holdout = "postgame_win_factors.evaluate_balance_holdout:main"
